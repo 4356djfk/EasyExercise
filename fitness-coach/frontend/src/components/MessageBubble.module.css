@@ -1,0 +1,182 @@
+.bubble {
+  flex-shrink: 0;
+  max-width: 85%;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  line-height: 1.55;
+  word-break: break-word;
+  font-size: 13px;
+  animation: fadeSlide 0.25s ease-out;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.bot {
+  align-self: flex-start;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 4px var(--radius) var(--radius) 4px;
+  color: var(--text-primary);
+}
+
+.user {
+  align-self: flex-end;
+  background: var(--accent-dim);
+  border: 1px solid rgba(196, 255, 14, 0.12);
+  border-radius: var(--radius) 4px 4px var(--radius);
+  color: var(--text-primary);
+}
+
+.formBubble {
+  max-width: 100%;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  border: none;
+  animation: none;
+}
+
+.planBubble {
+  padding: 0;
+  overflow: hidden;
+  max-width: 100%;
+  width: 100%;
+  background: transparent;
+  border: none;
+}
+
+.greeting {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* ── Markdown content ── */
+
+.markdown {
+  line-height: 1.7;
+}
+
+.markdown p {
+  margin: 0 0 8px;
+}
+
+.markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.markdown em {
+  color: var(--accent);
+  font-style: normal;
+}
+
+.markdown ul,
+.markdown ol {
+  margin: 4px 0 8px;
+  padding-left: 18px;
+}
+
+.markdown li {
+  margin-bottom: 3px;
+}
+
+.markdown li:last-child {
+  margin-bottom: 0;
+}
+
+.markdown h2,
+.markdown h3 {
+  margin: 12px 0 6px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.markdown h2 { font-size: 15px; }
+.markdown h3 { font-size: 14px; }
+
+.markdown hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 10px 0;
+}
+
+.markdown code {
+  background: var(--bg-hover);
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+/* ── Suggestions (exercise recommendations from chat) ── */
+
+.suggestionsBubble {
+  max-width: 100%;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  border: none;
+  margin-top: -4px;
+}
+
+.suggestionsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.suggestionCard {
+  width: 220px;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.suggestionCard:hover {
+  border-color: var(--accent);
+  background: var(--bg-hover);
+}
+
+.suggestionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 10px 12px 8px;
+}
+
+.suggestionDisplayName {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.suggestionEngName {
+  font-size: 10px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.suggestionImages {
+  display: flex;
+  gap: 1px;
+  background: var(--bg-deep);
+}
+
+.suggestionImg {
+  flex: 1;
+  width: 50%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  display: block;
+  background: var(--bg-deep);
+}

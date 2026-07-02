@@ -1,0 +1,27 @@
+.badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.safe {
+  background: rgba(0, 230, 118, 0.1);
+  color: var(--success);
+  border: 1px solid rgba(0, 230, 118, 0.2);
+}
+
+.caution {
+  background: rgba(255, 140, 66, 0.1);
+  color: var(--amber);
+  border: 1px solid rgba(255, 140, 66, 0.2);
+}
+
+.high {
+  background: rgba(255, 77, 90, 0.1);
+  color: var(--danger);
+  border: 1px solid rgba(255, 77, 90, 0.2);
+}

@@ -1,0 +1,10 @@
+torch>=2.0
+fastapi>=0.100
+uvicorn[standard]
+httpx
+pydantic
+openai
+pyyaml
+scikit-learn
+pytest
+pytest-cov

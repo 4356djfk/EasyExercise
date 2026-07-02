@@ -1,0 +1,18 @@
+model:
+  user_embed_dim: 128
+  action_embed_dim: 128
+  fusion_hidden_dim: 256
+  dropout: 0.3
+  num_classes: 3
+
+training:
+  batch_size: 256
+  epochs: 20
+  lr: 0.001
+  weight_decay: 0.01
+  early_stopping_patience: 10
+  validation_split: 0.1
+  test_split: 0.1
+  focal_gamma: 2.0
+  ordinal_lambda: 0.1
+  random_seed: 42
